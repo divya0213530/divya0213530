@@ -10,7 +10,7 @@
 - 📈 Experienced in **time-series forecasting** using GRU deep learning models
 - 🤖 Passionate about **local LLMs, RAG pipelines, and privacy-first AI**
 - 🎓 MSc Data Science @ GITAM University, Hyderabad — **84%**
-- 📫 Reach me at **dy9502123@gmail.com**
+- 📫 Reach me at *divyasandeboina62@gmail.com*
 - 🔗 Connect on **[LinkedIn](https://www.linkedin.com/in/divya-yadav-27238328a)**
 
 ---
